@@ -1,0 +1,14 @@
+[Unit]
+Description=Personal Task – Vite dev server
+After=network.target
+
+[Service]
+Type=simple
+User=boivinjo
+WorkingDirectory=/home/boivinjo/Documents/todo-dashboard
+ExecStart=/usr/bin/npm run dev
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
