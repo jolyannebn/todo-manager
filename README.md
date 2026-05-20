@@ -2,6 +2,8 @@
 
 A personal task management dashboard built with React 19, TypeScript, Vite and Tailwind CSS. No backend, no external UI library — all data lives in the browser's `localStorage`.
 
+> **About this project** — This app was built as an experiment in **vibe coding** with [Claude Code](https://claude.ai/code). The entire codebase was generated through natural language conversation with the AI, without writing a single line of code manually. The goal was to explore how far an AI coding assistant can take a project from scratch: scaffolding, feature development, design iterations, bug fixes, git setup, and documentation.
+
 ---
 
 ## Tech Stack
